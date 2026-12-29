@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · AcordeYa</title>
+<meta name="description" content="Política de privacidad de la aplicación AcordeYa.">
+<meta name="theme-color" content="#1f2a6b">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<style>
+:root{--bg:#eef0f4;--surface:#fff;--ink:#141923;--muted:#5b6376;--line:#dde1e9;--acc:#0f766e;--head:#1f2a6b}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1016;--surface:#161a22;--ink:#eef0f5;--muted:#99a1b3;--line:#2a303d;--acc:#5eead4;--head:#8b97ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+header img{width:48px;height:48px;border-radius:12px}
+h1{font-size:1.6rem;line-height:1.2;margin:0;color:var(--head)}
+.vig{color:var(--muted);font-size:.9rem;margin:4px 0 20px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:12px 0}
+h2{font-size:1.1rem;margin:0 0 6px}
+p,li{margin:6px 0}
+ul{padding-left:1.2rem;margin:6px 0}
+a{color:var(--acc)}
+code{font-size:.9em;background:var(--bg);padding:1px 5px;border-radius:5px}
+.res{border-left:4px solid var(--acc)}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<header><img src="icons/icon-192.png" alt=""><h1>Política de privacidad de AcordeYa</h1></header>
+<p class="vig">Vigente desde el 23-11-2026</p>
+
+<section class="res">
+<h2>En resumen</h2>
+<ul>
+<li>AcordeYa <b>no tiene cuentas</b>, no muestra publicidad y no usa herramientas de analítica ni de seguimiento.</li>
+<li>El micrófono se usa <b>solo cuando tú tocas un botón</b> para escuchar, y el sonido se procesa <b>dentro de tu teléfono</b>: no se graba en ningún servidor ni se envía a nadie.</li>
+<li>Tus canciones, preferencias y avances se guardan <b>solo en tu dispositivo</b>.</li>
+</ul>
+</section>
+
+<section>
+<h2>1. Responsable</h2>
+<p>El responsable de esta aplicación es <b>AcordeYa</b>. Para cualquier consulta sobre privacidad escribe a <a href="mailto:mauroalcainosa@gmail.com">mauroalcainosa@gmail.com</a>.</p>
+</section>
+
+<section>
+<h2>2. Micrófono y audio</h2>
+<ul>
+<li>La app pide permiso para usar el micrófono solo cuando tocas una función que escucha: reconocer un acorde, el afinador, «Escuchar música en vivo», las lecciones y juegos de «Aprende» o «Crea tu cancionero».</li>
+<li>El audio se analiza en tiempo real dentro del teléfono para detectar notas y acordes. No se envía a servidores de AcordeYa ni de terceros.</li>
+<li>En «Crea tu cancionero» puedes activar «Escribir también lo que se canta»: el reconocimiento de voz también funciona <b>dentro del teléfono</b>, con un modelo que se descarga una vez (ver punto 5). El audio no sale del dispositivo.</li>
+<li>Si eliges un archivo de audio o video de tu teléfono, se lee y analiza localmente; no se sube a ningún lado.</li>
+<li>Puedes quitar el permiso del micrófono cuando quieras en los ajustes de tu teléfono.</li>
+</ul>
+</section>
+
+<section>
+<h2>3. Datos que se guardan en tu dispositivo</h2>
+<p>La app guarda en el almacenamiento local de tu dispositivo (<code>localStorage</code>) solo lo necesario para funcionar:</p>
+<ul>
+<li>Preferencias: notación americana o latina (<code>oa-not</code>), instrumento que se muestra (<code>oa-ver</code>), modo zurdo (<code>oa-zurdo</code>), tempo y compás del metrónomo (<code>oa-bpm</code>, <code>oa-compas</code>) y la forma de mostrar los acordes al tocar con la hoja (<code>oa-enac</code>).</li>
+<li>Opciones del creador de cancionero: si se escribe también lo que se canta (<code>oa-letra</code>), el idioma de la canción (<code>oa-lang</code>) y la precisión del reconocedor de voz (<code>oa-cal</code>).</li>
+<li>Tu cancionero: las canciones que creas, pegas o escribes (<code>oa-songs</code>).</li>
+<li>Tu progreso en «Aprende»: estrellas, nivel, racha de días e insignias (<code>oa-prog</code>).</li>
+<li>Durante la sesión, una marca para no repetir la pantalla de bienvenida (<code>oa-splash</code>, en <code>sessionStorage</code>; se borra al cerrar).</li>
+<li>Historial de búsquedas (<code>oa-busq</code>): lo guardaban versiones anteriores, que tenían un buscador de canciones en internet. Ese buscador ya no existe y la app borra este historial automáticamente al abrirse.</li>
+</ul>
+<p>Si usas «Escribir también lo que se canta», el navegador también guarda en su caché el modelo de reconocimiento de voz descargado, para no descargarlo de nuevo. Ese modelo no contiene datos tuyos.</p>
+<p>Estos datos no se envían a AcordeYa ni a terceros, y AcordeYa no tiene acceso a ellos.</p>
+<p>El portapapeles solo se lee cuando tocas un botón «Pegar» (por ejemplo, «Pegar enlace» o «Pegar aquí»), para insertar lo que copiaste. Los sensores de movimiento del teléfono se usan solo para mostrar el piano en grande al girarlo; esa información no se guarda.</p>
+</section>
+
+<section>
+<h2>4. Cómo borrar tus datos</h2>
+<ul>
+<li>Para quitar una canción, ábrela en tu cancionero y toca «Quitar del cancionero».</li>
+<li>Para borrar todo: en Android ve a <i>Ajustes › Aplicaciones › AcordeYa › Almacenamiento › Borrar datos</i>, o simplemente desinstala la app. Si usas AcordeYa en el navegador, borra los datos del sitio desde la configuración del navegador.</li>
+</ul>
+</section>
+
+<section>
+<h2>5. Servicios de terceros</h2>
+<p>Para funcionar, la app carga algunos recursos desde servicios externos. Al hacerlo, esos servicios reciben datos técnicos propios de cualquier conexión a internet (como tu dirección IP y el tipo de navegador), según sus propias políticas de privacidad:</p>
+<ul>
+<li><b>Google Fonts</b> (Google): tipografías de la app. <a href="https://policies.google.com/privacy" rel="noopener">Política de Google</a>.</li>
+<li><b>jsDelivr</b>: entrega la biblioteca del reconocedor de voz, solo si activas «Escribir también lo que se canta». <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" rel="noopener">Política de jsDelivr</a>.</li>
+<li><b>Hugging Face</b>: descarga del modelo de reconocimiento de voz (entre 80 y 250 MB, solo la primera vez). <a href="https://huggingface.co/privacy" rel="noopener">Política de Hugging Face</a>.</li>
+<li><b>YouTube</b> (Google): si eliges un video, se muestra con el reproductor oficial incrustado (modo de privacidad mejorada <code>youtube-nocookie.com</code>). Si tocas «Buscar», se abre la búsqueda de YouTube en otra pestaña o en la app de YouTube, con el nombre de la canción que escribiste. <a href="https://policies.google.com/privacy" rel="noopener">Política de Google</a>.</li>
+</ul>
+<p>Estos son todos los servicios externos que usa la app. AcordeYa no abre buscadores ni sitios de acordes o letras: las canciones del cancionero las pegas o escribes tú. Los únicos enlaces externos son el de búsqueda de YouTube descrito arriba y los enlaces a las políticas de privacidad de esta página.</p>
+<p>AcordeYa no envía a estos servicios tu audio, tus canciones ni tu progreso.</p>
+</section>
+
+<section>
+<h2>6. Lo que AcordeYa no hace</h2>
+<ul>
+<li>No pide nombre, correo, teléfono ni ubicación.</li>
+<li>No vende ni comparte datos personales.</li>
+<li>No muestra anuncios ni usa analítica, cookies de seguimiento o identificadores publicitarios.</li>
+<li>No tiene compras dentro de la app ni chat entre usuarios.</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Público</h2>
+<p>AcordeYa está dirigida a personas de <b>13 años o más</b>. No está diseñada para menores de 13 años ni recopila a sabiendas datos de ellos.</p>
+</section>
+
+<section>
+<h2>8. Seguridad</h2>
+<p>La app se entrega por conexión cifrada (HTTPS). Como tus datos quedan solo en tu dispositivo, protegerlo con bloqueo de pantalla ayuda a mantenerlos privados.</p>
+</section>
+
+<section>
+<h2>9. Cambios a esta política</h2>
+<p>Si esta política cambia, publicaremos la nueva versión en esta misma dirección con su fecha de vigencia actualizada.</p>
+</section>
+
+<footer>AcordeYa · Política de privacidad · vigente desde el 23-11-2026 · <a href="./">Volver a la app</a></footer>
+</main>
+</body>
+</html>
